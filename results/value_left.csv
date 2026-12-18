@@ -1,0 +1,13 @@
+team,status,hours_saved_per_week,potential_hours_per_week,gap_hours_per_week,value_left_per_year
+T08,low trust,3.06,19.11,16.05,23364.26
+T07,decaying,7.71,19.16,11.44,16656.91
+T09,poor fit,10.42,19.23,8.81,12821.4
+T01,healthy,17.14,18.98,1.84,2676.12
+T02,healthy,18.28,19.11,0.84,1221.74
+T06,healthy,18.29,18.99,0.7,1017.86
+T04,healthy,18.91,19.19,0.27,399.16
+T03,healthy,19.74,19.55,0.0,0.0
+T05,healthy,21.4,19.37,0.0,0.0
+T10,healthy,20.05,19.48,0.0,0.0
+T11,healthy,20.06,19.45,0.0,0.0
+T12,healthy,19.6,19.35,0.0,0.0
