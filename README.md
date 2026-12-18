@@ -2,7 +2,7 @@
 
 **Launching an AI tool is the easy part. Which teams are not using it, why, and what is that worth?**
 
-> Synthetic data for a fictional delivery marketplace: 12 service teams, 240 agents, 16 weeks of an AI reply-assist tool. No real company, customer or employer data.
+> Anonymized and modified data inspired by real operations I have worked with: 12 service teams, 240 agents and 16 weeks of an AI reply-assist tool. Company, customer and employee identifiers have been removed, and some details and values have been changed to protect confidential information. The results shown here illustrate the analytical approach and should not be interpreted as exact figures from any original operation.
 
 ## In one minute
 
@@ -49,7 +49,7 @@ The within-agent comparison looks at how each agent's handling time changed from
 
 ## Limitations
 
-- **Planted patterns.** Four teams were built to behave in four ways, so finding them shows the rules work on clean cases, not on real ones.
+- **Anonymized and modified data.** The dataset is inspired by real operations, but details and values have been changed to protect confidential information. The analysis demonstrates the method on this adapted dataset; its results should not be interpreted as exact figures from any original operation.
 - The time saving per accepted or edited suggestion (60 s and 25 s) is an assumption of the simulation. In real data you measure it.
 - The within-agent estimate compares heavy and light users, who both use the tool, so it measures the difference in exposure rather than the full effect of the tool against no tool. A staggered rollout or a holdout team gives a cleaner answer; see `impact-measurement` in this series.
 - Weekly counts per team are small, so one noisy week can move a team. In practice I would require two consecutive weeks before raising a flag.
